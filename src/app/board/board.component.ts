@@ -109,8 +109,6 @@ export class BoardComponent implements OnInit {
 
     // Handle collisions and ball movement logic
     this.collisionDetection();
-    // Request animation frame for the next game loop iteration
-    requestAnimationFrame(() => this.drawGame());
   }
 
   private clearCanvas(): void {
